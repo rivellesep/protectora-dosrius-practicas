@@ -2,7 +2,7 @@
 
 > **Proyecto de prácticas.** No es la web oficial de Amics dels Animals Dosrius.
 
-**Estado:** hecha por un miembro del equipo, que la encontró fácil porque cada campo explica qué poner. Pendiente de repetirla con una persona ajena, siguiendo este protocolo.
+**Estado:** hecha por un miembro del equipo, que la encontró fácil porque cada campo explica qué poner. **No hecha con una persona ajena:** no encontramos a nadie disponible. El protocolo queda listo por si se hace más adelante (revisado el 01/12/2026 para Pages CMS 3).
 
 ## Objetivo
 
@@ -16,7 +16,7 @@ Comprobar que una persona que no conoce el proyecto puede hacer una tarea de edi
 
 ## Preparación (quien administra la web)
 
-1. En Pages CMS → **Collaborators** → **Invite**, escribir el correo de la persona.
+1. En Pages CMS → **Colaboradores** → **Invitar colaborador**, escribir el correo de la persona.
 2. Comprobar que la ficha de prueba que va a marcar como adoptada existe y está «Disponible». Por ejemplo, Tambor.
 3. Tener a mano una foto de un animal sin personas. Si la persona usa una foto suya del móvil, mejor: así se prueba el límite de tamaño.
 
@@ -31,8 +31,8 @@ Comprobar que una persona que no conoce el proyecto puede hacer una tarea de edi
 
 | Momento | Qué apuntar |
 | --- | --- |
-| Entrada | ¿Encuentra «Continue with email»? ¿Le llega el código? ¿Tiempo hasta ver la lista de animales? |
-| Alta del animal | ¿Encuentra «Add an entry»? ¿Qué campos le hacen dudar? ¿Le sale el error 413 con la foto? ¿Sabe resolverlo con la guía? ¿Qué escribe como descripción de la foto? |
+| Entrada | ¿Entra con el correo (sin GitHub)? ¿Le llega el código? ¿Tiempo hasta ver la lista de animales? |
+| Alta del animal | ¿Encuentra «Nueva entrada»? ¿Qué campos le hacen dudar? ¿Le sale el error 413 con la foto? ¿Sabe resolverlo con la guía? ¿Qué escribe como descripción de la foto? |
 | Cambio de estado | ¿Vuelve a la lista o se queda en la ficha anterior? ¿Cambia el animal correcto? |
 | Final | Tiempo total. ¿Pidió ayuda? ¿En qué punto? ¿Qué parte de la guía leyó y cuál se saltó? |
 
@@ -47,7 +47,7 @@ Comprobar que una persona que no conoce el proyecto puede hacer una tarea de edi
 1. Anotar aquí sus dudas, sus errores y los tiempos, sin datos personales de la persona.
 2. Cambiar la guía en un commit aparte que diga qué se cambió por esta prueba.
 3. Actualizar D4 en [RESULTADOS.md](RESULTADOS.md).
-4. Quitar a la persona de **Collaborators** en Pages CMS.
+4. Quitar a la persona de **Colaboradores** en Pages CMS.
 
 ## Lo que ya sabemos sin la prueba
 

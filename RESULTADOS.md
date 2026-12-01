@@ -4,7 +4,7 @@
 
 Medición de la web contra [CRITERIOS.md](CRITERIOS.md). Cada criterio se marca como **cumple**, **cumple en parte**, **no cumple** o **pendiente**, junto con la prueba que lo demuestra.
 
-Última actualización: 23/11/2026.
+Última actualización: 01/12/2026 (foto de Rufo y guía adaptada a Pages CMS 3).
 
 ## Resumen
 
@@ -39,7 +39,7 @@ Medición de la web contra [CRITERIOS.md](CRITERIOS.md). Cada criterio se marca 
 
 | # | Resultado | Prueba |
 | --- | --- | --- |
-| E1 | **Cumple** | Invitamos por Pages CMS a un correo sin cuenta de GitHub. Desde el móvil se entró con ese correo y el código que llegó por email, y se vio la lista de animales. |
+| E1 | **Cumple** | Invitamos por Pages CMS a un correo sin cuenta de GitHub. Desde el móvil se entró con ese correo y el código que llegó por email, y se vio la lista de animales. **Aviso:** el 01/12/2026 salió Pages CMS 3, que es una aplicación nueva; la invitación aparece como pendiente y no hemos vuelto a probar la entrada por correo con esta versión. |
 | E2 | **Cumple** | Con la cuenta de voluntario, desde el móvil, se hicieron las cuatro tareas: alta de Blanquito con foto, cambio de su estado a «Reservado», una noticia nueva (commit `904eefe`) y una frase añadida a la página «Contacto» (`f1fba58`). Todos los commits salen a nombre de `pages-cms[bot]`. Observado: después de guardar, el editor se queda en la misma ficha, y se cambió el estado de Blanquito creyendo que era Tambor. Va a la guía. |
 | E3 | **Cumple** | Medido tres veces: un push tardó 49 s en publicarse (09:31:13 → 09:32:02); un cambio de estado desde Pages CMS, 69 s (09:44:32 → 09:45:41); y el alta de Blanquito desde el móvil, 50 s (10:23:38 → 10:24:28). Las tres están muy por debajo de 5 minutos. La construcción se reparte así: preparar el entorno 38 s, clonar 2 s, instalar dependencias 37 s y construir unos 5 s. |
 | E4 | **Cumple en parte** | **Una foto de móvil sin tocar no se puede subir:** Pages CMS devuelve un error 413 con las fotos de más de unos 3 MB. Es un límite de su versión alojada en Vercel (issue #393, abierta). Lo que sí funciona: las fotos que caben (las de Commons, de unos 700 KB) se sirven en WebP a 320, 480 y 640 px, y el texto alternativo es obligatorio. El apaño para voluntarios es reducir la foto antes, por ejemplo enviándola por WhatsApp. Probado desde el móvil: la foto, enviada antes por WhatsApp, quedó en 240 KB (1536 × 2048 px), sin metadatos EXIF y por tanto sin GPS. Subió sin error y la web la sirve en tres tamaños. |
@@ -70,7 +70,7 @@ Medición de la web contra [CRITERIOS.md](CRITERIOS.md). Cada criterio se marca 
 | --- | --- | --- |
 | D1 | **Cumple** | [COMPARATIVA.md](COMPARATIVA.md), apartado de CMS. |
 | D2 | **Cumple** | [COMPARATIVA.md](COMPARATIVA.md), apartado de hosting. |
-| D3 | **Cumple** | [GUIA-EDITOR.md](GUIA-EDITOR.md). Pendiente de corregirla según lo que salga de la prueba D4. |
+| D3 | **Cumple** | [GUIA-EDITOR.md](GUIA-EDITOR.md). Revisada el 01/12/2026 con los nombres de los botones de Pages CMS 3. |
 | D4 | **Cumple en parte** | La hizo un miembro del equipo, no una persona ajena: no encontramos a nadie de fuera disponible. Le resultó fácil, porque cada campo del editor explica qué poner (son las descripciones de `.pages.yml`). La prueba con una persona ajena queda preparada en [PRUEBA-PERSONA-AJENA.md](PRUEBA-PERSONA-AJENA.md). |
 | D5 | **Cumple** | [APRENDIZAJE.md](APRENDIZAJE.md), separado en medido, observado y estimado. |
 
@@ -80,4 +80,5 @@ Medición de la web contra [CRITERIOS.md](CRITERIOS.md). Cada criterio se marca 
 - **Pages CMS reescribe los archivos al guardar.** Cambia el orden de los campos, pasa las listas al formato de varias líneas y quita las comillas que no hacen falta. No afecta a la web, pero el primer commit de cada ficha cambia más líneas de las que se han editado.
 - **El límite de tamaño de las fotos no estaba en la documentación.** Pages CMS no documenta cuánto puede pesar un archivo. Lo descubrimos al subir la primera foto de móvil (error 413) y buscando en sus issues. Lección: antes de elegir, probar el caso más típico del usuario real (aquí, una foto de móvil), no solo leer la documentación.
 - **Las fotos de móvil llevan la ubicación GPS.** Astro la quita de las imágenes que publica, pero el original se queda en el repositorio público. La guía pide desactivar la ubicación de la cámara o pasar la foto por WhatsApp, que la borra.
+- **La herramienta puede cambiar debajo de ti.** Una semana después de entregar, Pages CMS sacó la versión 3: interfaz nueva (casi toda en castellano), página de inicio distinta, borradores locales, roles de pago y las invitaciones migradas como pendientes. La guía, escrita con los botones antiguos, dejó de valer de un día para otro. Lección: en una guía para no técnicos, describir también qué hace cada botón y dónde está, no solo su nombre, y fechar la guía con la versión con la que se escribió.
 - **Astro acepta rutas de imagen absolutas desde la raíz** (`/src/assets/animales/luna.jpg`). Pages CMS no documenta si admite rutas relativas, pero con ese formato encajan los dos.

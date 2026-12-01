@@ -32,7 +32,7 @@ Medición de la web contra [CRITERIOS.md](CRITERIOS.md). Cada criterio se marca 
 | --- | --- | --- |
 | P1 | **Cumple** | El aviso sale arriba en todas las páginas y se repite en el pie, con un enlace a la página pública de la entidad en Teaming. |
 | P2 | **Cumple** | `npm run verify -- <url>` recorre las 20 URL del sitemap y una URL inexistente: todas llevan `meta robots` con `noindex` y la cabecera `X-Robots-Tag: noindex, nofollow`. |
-| P3 | **Cumple** | Animales inventados. No hay nombres ni teléfonos de voluntarios, y el correo es `hola@ejemplo.org`. Las 9 fotos son de Wikimedia Commons, con licencia libre y la autoría anotada en el README. Rufo usa una ilustración propia. |
+| P3 | **Cumple** | Animales inventados. No hay nombres ni teléfonos de voluntarios, y el correo es `hola@ejemplo.org`. Las 10 fotos son de Wikimedia Commons, con licencia libre y la autoría anotada en el README. |
 | P4 | **Cumple** | No hemos contactado con la entidad. Los datos reales salen de su página pública de Teaming, que está citada en el README. |
 
 ## Edición

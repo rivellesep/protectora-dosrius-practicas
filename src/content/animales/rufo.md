@@ -10,7 +10,7 @@ resumen: "Ya vive con una familia de Dosrius."
 llegada: 2026-05-10
 fotos:
   - imagen: /src/assets/animales/rufo.jpg
-    alt: "Ilustración provisional: huella de pata gris oscuro sobre fondo gris claro"
+    alt: "Perro mestizo de pelo color crema, sentado de perfil en un camino del bosque, con collar y arnés marrón"
 oculto: false
 ---
 

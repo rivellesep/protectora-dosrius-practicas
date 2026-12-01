@@ -44,7 +44,7 @@ Segunda web del programa, del 23/11/2026. Aquí no hubo guía paso a paso: elegi
 **Sobre la forma de trabajar**
 
 - **Escribir los criterios antes sirvió.** El fallo de las fotos no habría quedado tan claro sin un criterio que dijera «fotos sin prepararlas, también desde el móvil». Con él, el resultado es «cumple en parte», con el motivo y el apaño, en lugar de «más o menos funciona».
-- **Wikimedia Commons limita las descargas seguidas** (error 429). De las 10 fotos elegidas bajamos 9. Rufo se quedó con una ilustración.
+- **Wikimedia Commons limita las descargas seguidas** (error 429). De las 10 fotos elegidas bajamos 9. Rufo se quedó con una ilustración hasta el 01/12/2026, cuando bajamos su foto por separado.
 - **La herramienta de automatización del navegador no puede actuar en las páginas de autorización de GitHub.** Esos pasos los tiene que hacer una persona. Tiene sentido: dar permisos a una aplicación debe decidirlo alguien.
 
 ## Estimado
